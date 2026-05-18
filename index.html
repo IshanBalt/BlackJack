@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="table">
+      <section class="header-panel">
+        <div>
+          <p class="eyebrow">Blackjack</p>
+          <h1>Beat the dealer to 21.</h1>
+          <p class="subtitle">
+            Standard rules: face cards count as 10, aces can be 1 or 11, dealer stands on all 17s.
+          </p>
+        </div>
+        <div class="scoreboard">
+          <div>
+            <span>Wins</span>
+            <strong id="wins">0</strong>
+          </div>
+          <div>
+            <span>Losses</span>
+            <strong id="losses">0</strong>
+          </div>
+          <div>
+            <span>Pushes</span>
+            <strong id="pushes">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="game-grid">
+        <article class="hand-panel dealer-panel">
+          <div class="panel-head">
+            <h2>Dealer</h2>
+            <p id="dealer-total">Total: 0</p>
+          </div>
+          <div id="dealer-hand" class="cards"></div>
+        </article>
+
+        <article class="hand-panel player-panel">
+          <div class="panel-head">
+            <h2>Your Hand</h2>
+            <p id="player-total">Total: 0</p>
+          </div>
+          <div id="player-hand" class="cards"></div>
+        </article>
+      </section>
+
+      <section class="controls-panel">
+        <div class="controls">
+          <button id="deal-btn" class="primary">Deal</button>
+          <button id="hit-btn" disabled>Hit</button>
+          <button id="stand-btn" disabled>Stand</button>
+          <button id="reset-btn" class="ghost">Reset Score</button>
+        </div>
+        <p id="status" class="status">Press Deal to start a round.</p>
+      </section>
+    </main>
+
+    <template id="card-template">
+      <div class="card">
+        <span class="rank"></span>
+        <span class="suit"></span>
+      </div>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
